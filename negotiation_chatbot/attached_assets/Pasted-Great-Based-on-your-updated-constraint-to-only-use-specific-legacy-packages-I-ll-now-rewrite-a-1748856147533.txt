@@ -1,0 +1,102 @@
+Great! Based on your updated constraint to **only use specific legacy packages**, I'll now rewrite and optimize the prompt for code generation using **just the tools you've listed**—ensuring compatibility, voice + text support, human-like code quality, and deployability via VS Code or Notepad. Here's the **final prompt** ready for use with GPT:
+
+---
+
+### 🧠 **AI Code Generation Prompt: Legacy Tech-Based Price Negotiation Chatbot (Text + Voice)**
+
+> You are generating clean, modular, well-commented code that looks like it was written by a final-year B.Tech CSE student. Your task is to build a **price negotiating chatbot** with **text and voice input**, a simple and elegant UI, and a backend using **only the following Python packages**:
+
+```
+pandas==0.25.3  
+numpy==1.19.2  
+vaderSentiment==3.3.1  
+scikit-learn==0.22.2.post1  
+SpeechRecognition==3.8.1  
+PyMySQL==0.9.3  
+Flask==1.1.2  
+Flask-Cors==3.0.10  
+```
+
+---
+
+### 🧩 **PROJECT STRUCTURE & OUTPUT REQUIREMENTS:**
+
+#### 🧠 **NLP + ML Module:**
+
+* Use `scikit-learn` for intent classification with basic models like `MultinomialNB` or `SVC`.
+* Use `vaderSentiment` for sentiment detection of user responses.
+* Implement simple keyword-based negotiation logic (rule-based fallback if needed).
+* Use `pandas` + `numpy` for managing training data and bot logic.
+
+#### 🧏‍♂️ **Voice Input (SpeechRecognition):**
+
+* Capture microphone input using `SpeechRecognition` and convert it to text.
+* Integrate with the chatbot flow so users can negotiate by voice.
+* Return bot response as text (no TTS needed due to package constraints).
+
+#### 🌐 **Flask Backend:**
+
+* Serve chatbot responses through RESTful Flask endpoints (`/chat`, `/voice`, `/train`).
+* Store messages and sessions using `PyMySQL` to interact with a MySQL database.
+* Enable CORS using `Flask-Cors` to allow frontend integration.
+
+#### 💬 **Frontend UI:**
+
+* Use a **clean HTML/CSS/JS-based frontend**, deployable via VS Code or Notepad.
+* No external frameworks like React—just elegant, well-styled vanilla JS.
+* Include:
+
+  * Chat interface with typing effect
+  * Voice input button using browser-side `navigator.mediaDevices`
+  * Colorful but not clumsy UI (e.g., light blue, soft purple gradients)
+  * Google Fonts like `Poppins` or `Nunito`
+
+#### 🗃️ **Database Schema (MySQL via PyMySQL):**
+
+* `users`, `messages`, `sessions`
+* Store: user\_id, message\_text, sentiment, timestamp, intent, offer\_price
+
+---
+
+### ✅ **KEY INSTRUCTIONS:**
+
+* Code must be:
+
+  * **Human-readable**
+  * **Commented well**
+  * **Easily editable by a student**
+* No modern transformer models. Stick to classic ML (SVM/Naive Bayes) for intent.
+* Training data for classification should be embedded or read from CSV (`pandas`).
+* Must run in any modern browser (Chrome, Firefox).
+* Compatible with **VS Code or even plain Notepad** (HTML/JS frontend).
+
+---
+
+### 📝 Example Commands:
+
+```bash
+pip install pandas==0.25.3
+pip install numpy==1.19.2
+pip install vaderSentiment==3.3.1
+pip install scikit-learn==0.22.2.post1
+pip install SpeechRecognition==3.8.1
+pip install PyMySQL==0.9.3
+pip install Flask==1.1.2
+pip install Flask-Cors==3.0.10
+```
+
+---
+
+### 📦 FINAL OUTPUT EXPECTATION:
+
+Generate:
+
+* `/backend/app.py` — Flask app with endpoints
+* `/backend/nlp_model.py` — ML + sentiment model
+* `/frontend/index.html`, `/style.css`, `/main.js` — elegant, functional UI
+* `/data/training_data.csv` — sample negotiation phrases with intents
+* `/README.md` — setup instructions for students
+
+---
+
+Would you like me to now generate the **starter backend + frontend code** using this exact prompt structure?

@@ -1,0 +1,85 @@
+text,intent
+hello,greeting
+hi there,greeting
+good morning,greeting
+hey,greeting
+howdy,greeting
+what's the price,price_inquiry
+how much does it cost,price_inquiry
+what's the cost,price_inquiry
+price please,price_inquiry
+how much for this,price_inquiry
+can you give me a discount,negotiate_discount
+that's too expensive,negotiate_price
+can we negotiate,negotiate_general
+lower the price,negotiate_price
+best price,negotiate_best_price
+final offer,negotiate_final
+can you do better,negotiate_better
+is that your best price,negotiate_best_price
+I'll pay 100,price_offer
+how about 50 dollars,price_offer
+I can offer 200,price_offer
+would you take 150,price_offer
+my budget is 75,price_offer
+deal,agreement
+okay I'll take it,agreement
+sounds good,agreement
+I agree,agreement
+yes please,agreement
+no thanks,rejection
+too expensive,rejection
+not interested,rejection
+I'll pass,rejection
+no deal,rejection
+tell me more,info_request
+what features does it have,info_request
+can you describe it,info_request
+more details please,info_request
+goodbye,farewell
+bye,farewell
+see you later,farewell
+thanks anyway,farewell
+what do you have,price_inquiry
+show me products,info_request
+what's available,info_request
+I want to buy something,greeting
+looking for a deal,negotiate_general
+what's your lowest price,negotiate_best_price
+I need a better price,negotiate_price
+that's reasonable,agreement
+I'll think about it,rejection
+maybe later,rejection
+not today,rejection
+what's included,info_request
+any warranties,info_request
+how about 25% off,negotiate_discount
+can you match this price,negotiate_price
+I found it cheaper elsewhere,negotiate_price
+what's your final price,negotiate_final
+take it or leave it,negotiate_final
+I'm interested,greeting
+sounds expensive,negotiate_price
+that works for me,agreement
+perfect,agreement
+sold,agreement
+I'll buy it,agreement
+cash only,price_offer
+credit card ok,info_request
+do you deliver,info_request
+when can I get it,info_request
+is this negotiable,negotiate_general
+firm price,info_request
+any discounts available,negotiate_discount
+bulk pricing,negotiate_discount
+student discount,negotiate_discount
+first time buyer,negotiate_discount
+returning customer,negotiate_discount
+what's the catch,info_request
+seems too good to be true,info_request
+I'm skeptical,rejection
+prove it's worth it,info_request
+convince me,negotiate_general
+I need time to decide,rejection
+let me sleep on it,rejection
+I'll get back to you,rejection
